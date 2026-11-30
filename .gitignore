@@ -11,5 +11,6 @@ dist-ssr
 .vinxi
 __unconfig*
 todos.json
-
 .playwright-mcp
+.agents
+.claude
